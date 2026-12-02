@@ -18,6 +18,7 @@ function buildLlmsTxt() {
   lines.push("");
   lines.push(`- Site: ${siteUrl}`);
   lines.push(`- Telefone/WhatsApp: ${site.phoneDisplay}`);
+  lines.push(`- E-mail: ${site.email}`);
   lines.push(`- Endereço: ${site.address.line1}, ${site.address.line2}`);
   lines.push(`- Instagram: ${site.social.instagram}`);
   lines.push("");
@@ -61,11 +62,13 @@ function buildLlmsTxt() {
 
   lines.push("## Outras páginas");
   lines.push("");
+  lines.push(`- [Todos os imóveis (busca por região, metragem, venda ou aluguel)](${siteUrl}/todos-os-imoveis)`);
   lines.push(`- [Imóveis à venda](${siteUrl}/imoveis)`);
   lines.push(`- [Imóveis para alugar](${siteUrl}/aluguel)`);
   lines.push(`- [Sobre a Grupo Alves Imóveis](${siteUrl}/sobre)`);
   lines.push(`- [Financiamento](${siteUrl}/financie)`);
   lines.push(`- [Negociar/anunciar um imóvel](${siteUrl}/negocie)`);
+  lines.push(`- [Trabalhe conosco](${siteUrl}/trabalhe-conosco)`);
   lines.push(`- [Contato](${siteUrl}/contato)`);
 
   return lines.join("\n");

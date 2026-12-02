@@ -10,6 +10,7 @@ export const site = {
   cnpj: "54.020.041/0001-79",
   phoneDisplay: "(81) 99619-5985",
   phoneWhatsapp: "5581996195985",
+  email: "grupoalvescomercial@gmail.com",
   address: {
     line1: "Rua Padre Carapuceiro, 752 - Sala 1308",
     line2: "Boa Viagem - Recife/PE, 51020-280",
@@ -31,10 +32,12 @@ export function instagramLink(url?: string) {
 
 export const navLinks = [
   { href: "/", label: "Início" },
+  { href: "/todos-os-imoveis", label: "Todos os Imóveis" },
   { href: "/imoveis", label: "Comprar" },
   { href: "/aluguel", label: "Alugar" },
   { href: "/sobre", label: "Sobre" },
   { href: "/contato", label: "Contato" },
   { href: "/financie", label: "Financie" },
   { href: "/negocie", label: "Negocie seu Imóvel" },
+  { href: "/trabalhe-conosco", label: "Trabalhe Conosco" },
 ];

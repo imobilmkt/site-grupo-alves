@@ -4,6 +4,7 @@ import { formatPrice, properties } from "@/data/properties";
 import { site, whatsappLink } from "@/lib/site";
 import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
+import { PropertySearchBar } from "@/components/property-search-bar";
 
 const HOME_WHATSAPP_MESSAGE =
   "Olá! Vim pelo site da Grupo Alves Imóveis e gostaria de falar com um corretor.";
@@ -12,6 +13,9 @@ export default function Home() {
   const forSale = properties.filter((property) => property.purpose === "Venda");
   const [feature, ...rest] = forSale;
   const sideListings = rest.slice(0, 4);
+  const neighborhoods = Array.from(
+    new Set(properties.map((property) => property.neighborhood).filter(Boolean))
+  ).sort((a, b) => a!.localeCompare(b!, "pt-BR")) as string[];
 
   return (
     <>
@@ -60,6 +64,10 @@ export default function Home() {
             <path d="M12 4v15m0 0 6-6m-6 6-6-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
+      </section>
+
+      <section className="relative z-10 mx-auto -mt-10 max-w-6xl px-6 md:-mt-14">
+        <PropertySearchBar neighborhoods={neighborhoods} />
       </section>
 
       {feature && (

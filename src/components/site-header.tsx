@@ -32,7 +32,7 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-5 lg:gap-6 xl:flex">
           {navLinks.map((link) => {
             const active = pathname === link.href;
             return (
@@ -56,7 +56,7 @@ export function SiteHeader() {
           </WhatsAppButton>
         </nav>
 
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center gap-2 xl:hidden">
           <WhatsAppButton
             href={whatsappLink(HEADER_WHATSAPP_MESSAGE)}
             aria-label="Falar no WhatsApp"
@@ -78,7 +78,7 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <div className="border-t border-white/10 bg-navy-900 px-6 py-4 md:hidden">
+        <div className="border-t border-white/10 bg-navy-900 px-6 py-4 xl:hidden">
           <nav className="flex flex-col gap-4">
             {navLinks.map((link) => (
               <Link
