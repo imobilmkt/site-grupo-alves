@@ -5,6 +5,7 @@ import { site, whatsappLink } from "@/lib/site";
 import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { PropertySearchBar } from "@/components/property-search-bar";
+import { NeighborhoodExplorer } from "@/components/neighborhood-explorer";
 
 const HOME_WHATSAPP_MESSAGE =
   "Olá! Vim pelo site da Grupo Alves Imóveis e gostaria de falar com um corretor.";
@@ -152,6 +153,8 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      <NeighborhoodExplorer properties={properties} />
 
       <section className="bg-navy-950 text-cream">
         <div className="mx-auto grid max-w-7xl md:grid-cols-2">

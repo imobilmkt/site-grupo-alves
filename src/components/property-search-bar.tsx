@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
-import { AREA_OPTIONS, SEARCH_PURPOSE_OPTIONS, type AreaOptionValue } from "@/lib/property-search";
+import { AREA_OPTIONS, SEARCH_PURPOSE_OPTIONS, getAreaOption, type AreaOptionValue } from "@/lib/property-search";
 
 const NEIGHBORHOOD_ALL = "Todos";
 
@@ -17,7 +17,11 @@ export function PropertySearchBar({ neighborhoods }: { neighborhoods: string[] }
     const params = new URLSearchParams();
     if (purpose !== "Todos") params.set("finalidade", purpose);
     if (neighborhood !== NEIGHBORHOOD_ALL) params.set("regiao", neighborhood);
-    if (area !== "todos") params.set("metragem", area);
+    if (area !== "todos") {
+      const option = getAreaOption(area);
+      if (option.min > 0) params.set("metragemMin", String(option.min));
+      if (Number.isFinite(option.max)) params.set("metragemMax", String(option.max));
+    }
     const query = params.toString();
     router.push(`/todos-os-imoveis${query ? `?${query}` : ""}`);
   }

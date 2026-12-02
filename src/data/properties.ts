@@ -30,7 +30,7 @@ export type Property = {
 export const properties: Property[] = [
   {
     id: "icon-design-living",
-    title: "Studio mobiliado no Edf. Icon Design Living",
+    title: "Studio mobiliado de 58 m² em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Av. Engenheiro Domingos Ferreira, 2448 - Boa Viagem, Recife - PE, 51020-030",
     neighborhood: "Boa Viagem",
@@ -59,7 +59,7 @@ export const properties: Property[] = [
   },
   {
     id: "studio-portal-dos-corais",
-    title: "Studio mobiliado no Edf. Portal dos Corais",
+    title: "Studio mobiliado de 54 m² em Boa Viagem",
     location: "Segundo Jardim, Boa Viagem - Recife/PE",
     address: "Segundo Jardim, Boa Viagem - Recife/PE · A poucos passos da praia",
     neighborhood: "Boa Viagem",
@@ -90,7 +90,7 @@ export const properties: Property[] = [
   },
   {
     id: "edf-maria-ligia",
-    title: "Apartamento no Edf. Maria Lígia — 1ª locação",
+    title: "Apartamento com 2 quartos (59 m²) em Boa Viagem — 1ª locação",
     location: "Boa Viagem, Recife - PE",
     address: "Rua Antônio Falcão, 979 - Boa Viagem, Recife - PE, 51020-240",
     neighborhood: "Boa Viagem",
@@ -121,7 +121,7 @@ export const properties: Property[] = [
   },
   {
     id: "quinta-manuel-rodrigues",
-    title: "Flat mobiliado no Quinta Manuel Rodrigues Residence",
+    title: "Flat mobiliado de 53 m² em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Rua Pedro Américo Galvão, 129 - Boa Viagem, Recife - PE, 51011-560",
     neighborhood: "Boa Viagem",
@@ -134,10 +134,10 @@ export const properties: Property[] = [
     areaM2: 53,
     bedrooms: 2,
     furnished: true,
-    stats: ["53 m²", "2 quartos mobiliados", "9º andar", "Pronto para morar"],
+    stats: ["53 m²", "2 quartos mobiliados", "Pronto para morar"],
     highlights: [
       "2 quartos mobiliados, pronto para morar",
-      "9º andar, 53 m²",
+      "53 m², bem distribuídos e iluminados",
       "Excelente localização em Boa Viagem, perto da praia, supermercados, restaurantes, academias e farmácias",
       "Lazer do condomínio: piscina, salão de festas, lavanderia e serviço de camareira (contratação à parte)",
     ],
@@ -177,7 +177,7 @@ export const properties: Property[] = [
   },
   {
     id: "alphaville-pernambuco-2",
-    title: "Casa exclusiva no Alphaville Pernambuco 2",
+    title: "Casa exclusiva em Vargem Fria, Jaboatão dos Guararapes",
     location: "Vargem Fria, Jaboatão dos Guararapes - PE",
     address: "Rodovia BR 232, Km 17.1 - Vargem Fria, Jaboatão dos Guararapes - PE",
     neighborhood: "Vargem Fria",
@@ -208,7 +208,7 @@ export const properties: Property[] = [
   },
   {
     id: "jardim-tulipas-30-andar",
-    title: "Apartamento no Edf. Jardim das Tulipas — 30º andar",
+    title: "Apartamento amplo com 4 suítes (185 m²) em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Rua Professor Júlio Ferreira de Melo, 562 - Apartamento 3002 - Boa Viagem, Recife - PE, 51020-231",
     neighborhood: "Boa Viagem",
@@ -223,9 +223,9 @@ export const properties: Property[] = [
     bathrooms: 4,
     parkingSpaces: 3,
     furnished: false,
-    stats: ["185 m² privativos", "30º andar", "4 suítes na planta original", "3 vagas de garagem"],
+    stats: ["185 m² privativos", "4 suítes na planta original", "3 vagas de garagem"],
     highlights: [
-      "185 m² de área privativa no 30º andar, com excelente ventilação e iluminação natural",
+      "185 m² de área privativa, com excelente ventilação e iluminação natural",
       "Ampla sala de estar e jantar, ideal para receber",
       "4 suítes na planta original",
       "Suíte de serviço com dependência completa",
@@ -239,7 +239,7 @@ export const properties: Property[] = [
   },
   {
     id: "jardim-tulipas-18-andar",
-    title: "Apartamento mobiliado no Edf. Jardim das Tulipas — 18º andar",
+    title: "Apartamento mobiliado com 2 suítes (185 m²) em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Rua Professor Júlio Ferreira de Melo, 562 - Boa Viagem, Recife - PE",
     neighborhood: "Boa Viagem",
@@ -254,10 +254,10 @@ export const properties: Property[] = [
     bathrooms: 2,
     parkingSpaces: 3,
     furnished: true,
-    stats: ["185 m² privativos", "18º andar", "2 suítes", "Mobiliado"],
+    stats: ["185 m² privativos", "2 suítes", "Mobiliado"],
     highlights: [
       "Vendido porteira fechada, incluindo móveis planejados, mobiliário e eletrodomésticos de alto padrão",
-      "185 m² de área privativa no 18º andar, com excelente ventilação e iluminação natural",
+      "185 m² de área privativa, com excelente ventilação e iluminação natural",
       "Ampla sala de estar e jantar com piso em porcelanato",
       "2 suítes, sendo uma ampla suíte master com hidromassagem e ar-condicionado",
       "Possibilidade de conversão da suíte master em uma terceira suíte",
@@ -272,7 +272,7 @@ export const properties: Property[] = [
   },
   {
     id: "costa-blanca",
-    title: "Apartamento no Edf. Costa Blanca",
+    title: "Apartamento com 3 quartos (102 m²) em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "R. Pastor José Amaro da Silva, 112 - Boa Viagem, Recife - PE, 51021-230",
     neighborhood: "Boa Viagem",
@@ -301,7 +301,7 @@ export const properties: Property[] = [
   },
   {
     id: "parador-de-cervantes",
-    title: "Apartamento no Edf. Parador de Cervantes",
+    title: "Apartamento com 2 quartos (60 m²) em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Rua Serinhaém - Boa Viagem, Recife - PE, 51021-200",
     neighborhood: "Boa Viagem",
@@ -314,9 +314,9 @@ export const properties: Property[] = [
     priceNote: "Condomínio R$ 645,68 · IPTU R$ 243,87",
     areaM2: 60,
     bedrooms: 2,
-    stats: ["60 m²", "4º andar (apto 401)", "2 quartos (1 suíte)", "Varanda"],
+    stats: ["60 m²", "2 quartos (1 suíte)", "Varanda"],
     highlights: [
-      "60 m² no 4º andar, apartamento 401",
+      "60 m², com ótima disposição interna",
       "2 quartos, sendo 1 suíte",
       "Varanda",
       "Cozinha americana",
@@ -328,7 +328,7 @@ export const properties: Property[] = [
   },
   {
     id: "plaza-athenee",
-    title: "Apartamento no Edf. Plaza Athenee",
+    title: "Apartamento com 2 quartos (57 m²) em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Rua Aristídes Muniz, 89/101 - Apto 402 - Boa Viagem, Recife - PE, 51020-150",
     neighborhood: "Boa Viagem",
@@ -358,7 +358,7 @@ export const properties: Property[] = [
   },
   {
     id: "paiva-home-stay",
-    title: "Flat mobiliado no Paiva Home Stay",
+    title: "Flat mobiliado de 30 m² em Barra de Jangada",
     location: "Barra de Jangada, Jaboatão dos Guararapes - PE",
     address: "Av. Bernardo Vieira de Melo, 8.472 - Barra de Jangada, Jaboatão dos Guararapes - PE",
     neighborhood: "Barra de Jangada",
@@ -383,7 +383,7 @@ export const properties: Property[] = [
   },
   {
     id: "edf-maria-renda",
-    title: "Apartamento mobiliado no Edf. Maria Renda",
+    title: "Apartamento mobiliado com 2 quartos em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Rua dos Navegantes, 785 - Boa Viagem, Recife - PE",
     neighborhood: "Boa Viagem",
@@ -397,12 +397,11 @@ export const properties: Property[] = [
     bathrooms: 2,
     parkingSpaces: 1,
     furnished: true,
-    stats: ["2 quartos (1 suíte)", "14º andar", "1 vaga de garagem", "100% mobiliado"],
+    stats: ["2 quartos (1 suíte)", "1 vaga de garagem", "100% mobiliado"],
     highlights: [
       "2 quartos, sendo 1 suíte",
       "Banheiro social",
       "100% mobiliado",
-      "14º andar",
       "1 vaga de garagem",
       "Portaria eletrônica",
       "Localização privilegiada em Boa Viagem",
@@ -413,7 +412,7 @@ export const properties: Property[] = [
   },
   {
     id: "portal-da-praia",
-    title: "Studio mobiliado no Edf. Studio Portal da Praia",
+    title: "Studio mobiliado de 47 m² em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Rua Desembargador João Paes, nº 60 - Boa Viagem, Recife - PE, 51021-360",
     neighborhood: "Boa Viagem",
@@ -425,9 +424,9 @@ export const properties: Property[] = [
     price: 5000,
     areaM2: 47,
     bedrooms: 2,
-    stats: ["47 m²", "2 quartos (1 suíte)", "16º andar (1603)", "Nascente"],
+    stats: ["47 m²", "2 quartos (1 suíte)", "Nascente"],
     highlights: [
-      "47 m², 16º andar (apartamento 1603), posição nascente",
+      "47 m², posição nascente",
       "2 quartos, sendo 1 suíte",
       "Água e gás inclusos",
       "Serviço de camareira incluso",
@@ -439,7 +438,7 @@ export const properties: Property[] = [
   },
   {
     id: "maria-katarina",
-    title: "Apartamento no Edf. Maria Katarina — Apto 303",
+    title: "Apartamento com 3 quartos (93,5 m²) em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Rua Francisco da Cunha, 70 - Boa Viagem, Recife - PE, 51020-050",
     neighborhood: "Boa Viagem",
@@ -454,13 +453,13 @@ export const properties: Property[] = [
     bedrooms: 3,
     bathrooms: 3,
     parkingSpaces: 1,
-    stats: ["93,5 m²", "3 quartos (1 suíte)", "3º andar (equivale ao 5º)", "1 vaga coberta"],
+    stats: ["93,5 m²", "3 quartos (1 suíte)", "1 vaga coberta"],
     highlights: [
       "93,5 m², com sala para 2 ambientes e varanda",
       "3 quartos, sendo 1 suíte com dependência reversível",
       "1 banheiro social com box blindex e banheiro de serviço",
       "1 vaga de garagem coberta · posição leste",
-      "3º andar (equivale ao 5º) · prédio com 16 andares e 4 unidades por andar",
+      "Prédio com 16 andares e 4 unidades por andar",
       "Condomínio com piscina adulto e infantil, academia, salão de jogos e portaria 24h",
       "Água e gás encanado inclusos no condomínio",
     ],
@@ -470,7 +469,7 @@ export const properties: Property[] = [
   },
   {
     id: "recife-flat",
-    title: "Flat no Edf. Recife Flat Home Service",
+    title: "Flat de 52 m² em Boa Viagem",
     location: "Boa Viagem, Recife - PE",
     address: "Rua Dr. Luiz Inácio Pessoa de Melo, 83 - Boa Viagem, Recife - PE, 51030-320",
     neighborhood: "Boa Viagem",
@@ -496,7 +495,7 @@ export const properties: Property[] = [
   },
   {
     id: "bosque-da-tamarineira",
-    title: "Apartamento no Edf. Bosque da Tamarineira",
+    title: "Apartamento com 3 quartos (63 m²) em Tamarineira",
     location: "Tamarineira, Recife - PE",
     address: "Rua Alfredo Osório, 155 - Tamarineira, Recife - PE, 52051-180",
     neighborhood: "Tamarineira",
@@ -511,7 +510,7 @@ export const properties: Property[] = [
     bedrooms: 3,
     bathrooms: 2,
     parkingSpaces: 1,
-    stats: ["63 m²", "4º andar", "3 quartos (1 suíte)", "1 vaga rotativa"],
+    stats: ["63 m²", "3 quartos (1 suíte)", "1 vaga rotativa"],
     highlights: [
       "63 m², com sala, cozinha e varanda",
       "3 quartos, sendo 1 suíte, e 2 banheiros",
@@ -526,7 +525,7 @@ export const properties: Property[] = [
   },
   {
     id: "candeias-ville",
-    title: "Apartamento no Edf. Candeias Ville",
+    title: "Apartamento com 2 quartos em Candeias",
     location: "Candeias, Jaboatão dos Guararapes - PE",
     address: "Avenida Abdo Cabus - Candeias, Jaboatão dos Guararapes - PE, 54440-350",
     neighborhood: "Candeias",

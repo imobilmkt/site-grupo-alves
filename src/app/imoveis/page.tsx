@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PropertyFilters } from "@/components/property-filters";
+import { PropertyBrowser } from "@/components/property-browser";
 import { formatPrice, properties } from "@/data/properties";
 import { site, siteUrl, whatsappLink } from "@/lib/site";
 import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
@@ -60,7 +60,7 @@ export default function ImoveisPage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-16 md:py-20">
-        <PropertyFilters properties={forSale} showPurposeFilter={false} />
+        <PropertyBrowser properties={forSale} showPurposeFilter={false} />
       </section>
 
       <FaqSection title="Perguntas frequentes sobre imóveis à venda" faqs={saleFaqs} />

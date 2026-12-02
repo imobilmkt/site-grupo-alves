@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { PropertyFilters } from "@/components/property-filters";
+import { PropertyBrowser } from "@/components/property-browser";
 import { properties } from "@/data/properties";
 import { site, siteUrl, whatsappLink } from "@/lib/site";
 import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
-import { isAreaOptionValue } from "@/lib/property-search";
 
 export const metadata: Metadata = {
   title: "Todos os Imóveis",
@@ -28,24 +27,35 @@ function parsePurpose(value?: string): "Todos" | "Venda" | "Aluguel" {
   return value === "Venda" || value === "Aluguel" ? value : "Todos";
 }
 
-type SearchParams = Promise<{ finalidade?: string; regiao?: string; metragem?: string }>;
+function parseNumber(value?: string) {
+  const parsed = Number(value);
+  return value && Number.isFinite(parsed) ? parsed : undefined;
+}
+
+type SearchParams = Promise<{
+  finalidade?: string;
+  regiao?: string;
+  metragemMin?: string;
+  metragemMax?: string;
+}>;
 
 async function FilteredProperties({ searchParams }: { searchParams: SearchParams }) {
   const params = await searchParams;
 
-  const initialPurpose = parsePurpose(params.finalidade);
   const initialNeighborhood = properties.some((property) => property.neighborhood === params.regiao)
-    ? (params.regiao as string)
-    : "Todos";
-  const initialArea = isAreaOptionValue(params.metragem) ? params.metragem : "todos";
+    ? params.regiao
+    : undefined;
 
   return (
-    <PropertyFilters
+    <PropertyBrowser
       properties={properties}
       showPurposeFilter
-      initialPurpose={initialPurpose}
-      initialNeighborhood={initialNeighborhood}
-      initialArea={initialArea}
+      initial={{
+        purpose: parsePurpose(params.finalidade),
+        neighborhood: initialNeighborhood,
+        areaMin: parseNumber(params.metragemMin),
+        areaMax: parseNumber(params.metragemMax),
+      }}
     />
   );
 }
@@ -74,7 +84,7 @@ export default function TodosOsImoveisPage({ searchParams }: { searchParams: Sea
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-16 md:py-20">
-        <Suspense fallback={<PropertyFilters properties={properties} showPurposeFilter />}>
+        <Suspense fallback={<PropertyBrowser properties={properties} showPurposeFilter />}>
           <FilteredProperties searchParams={searchParams} />
         </Suspense>
       </section>
