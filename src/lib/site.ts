@@ -12,7 +12,7 @@ export const site = {
   phoneWhatsapp: "5581996195985",
   email: "grupoalvescomercial@gmail.com",
   address: {
-    line1: "Rua Padre Carapuceiro, 752 - Sala 1308",
+    line1: "Rua Padre Carapuceiro, 752 - Salas 1306/1308",
     line2: "Boa Viagem - Recife/PE, 51020-280",
     mapsQuery: "Rua Padre Carapuceiro, 752, Boa Viagem, Recife - PE, 51020-280",
   },
