@@ -20,6 +20,21 @@ export const site = {
     instagram: "https://www.instagram.com/grupoalvesimoveis/",
     facebook: "https://facebook.com/profile.php?id=61577472453841",
   },
+  // Dados confirmados no Perfil da Empresa no Google (verificado, gerenciado
+  // pela agência IMOBIL MKT) em 2026-12-03: data de abertura, horário de
+  // funcionamento e avaliações reais — usados no schema.org e nos badges de
+  // prova social do site.
+  foundingDate: "2024-02-22",
+  googleBusinessProfileUrl: "https://share.google/FrtDfMOi2DDBpruGG",
+  googleRating: {
+    value: 5,
+    count: 13,
+  },
+  openingHours: {
+    days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    opens: "08:00",
+    closes: "17:00",
+  },
 };
 
 export function whatsappLink(message: string) {

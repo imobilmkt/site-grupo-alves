@@ -116,7 +116,21 @@ const organizationJsonLd = {
     if (salePrices.length === 0) return undefined;
     return `${formatPrice(Math.min(...salePrices), "Venda")} - ${formatPrice(Math.max(...salePrices), "Venda")}`;
   })(),
-  sameAs: [site.social.instagram, site.social.facebook],
+  foundingDate: site.foundingDate,
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: site.openingHours.days,
+    opens: site.openingHours.opens,
+    closes: site.openingHours.closes,
+  },
+  // Nota real e número de avaliações do Perfil da Empresa no Google
+  // (verificado em 2026-12-03) — não um número estimado ou gerado.
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: site.googleRating.value,
+    reviewCount: site.googleRating.count,
+  },
+  sameAs: [site.social.instagram, site.social.facebook, site.googleBusinessProfileUrl],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

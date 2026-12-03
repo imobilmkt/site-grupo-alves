@@ -17,6 +17,7 @@ const staticLastModified: Record<string, string> = {
   "/contato": "2026-12-03",
   "/financie": "2026-12-03",
   "/negocie": "2026-12-03",
+  "/guia-de-compra": "2026-12-03",
   "/trabalhe-conosco": "2026-12-01",
   "/politica-de-privacidade": "2026-12-03",
 };

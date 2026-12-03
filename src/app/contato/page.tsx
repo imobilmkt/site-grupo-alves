@@ -3,6 +3,9 @@ import { ContactForm } from "@/components/contact-form";
 import { site, whatsappLink } from "@/lib/site";
 import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
+import { GoogleRatingBadge } from "@/components/google-rating-badge";
+
+const weekdayHours = `Segunda a sexta, das ${site.openingHours.opens} às ${site.openingHours.closes}`;
 
 export const metadata: Metadata = {
   title: "Contato",
@@ -44,6 +47,11 @@ export default function ContatoPage() {
             >
               {site.phoneDisplay}
             </a>
+            <p className="pt-2 text-sm text-navy-800/70">
+              <span className="font-semibold text-navy-900">Horário de atendimento:</span>{" "}
+              {weekdayHours}. Fechado aos sábados e domingos.
+            </p>
+            <GoogleRatingBadge className="pt-1 text-sm text-navy-800/70 hover:text-gold-600" />
           </div>
 
           <div className="mt-6 flex flex-wrap gap-3">
@@ -62,6 +70,14 @@ export default function ContatoPage() {
             >
               <InstagramIcon className="h-4 w-4" />
               Ver Instagram
+            </a>
+            <a
+              href={site.googleBusinessProfileUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center gap-2 rounded-lg border border-navy-900 px-6 py-3 text-sm font-semibold text-navy-900 transition hover:bg-navy-900 hover:text-gold-400"
+            >
+              Ver perfil no Google
             </a>
           </div>
 

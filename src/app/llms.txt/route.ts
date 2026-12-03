@@ -76,6 +76,7 @@ function buildLlmsTxt() {
   lines.push(`- [Imóveis para alugar](${siteUrl}/aluguel)`);
   lines.push(`- [Sobre a Grupo Alves Imóveis](${siteUrl}/sobre)`);
   lines.push(`- [Financiamento](${siteUrl}/financie)`);
+  lines.push(`- [Guia de compra: ITBI, escritura e registro de imóveis](${siteUrl}/guia-de-compra)`);
   lines.push(`- [Negociar/anunciar um imóvel](${siteUrl}/negocie)`);
   lines.push(`- [Trabalhe conosco](${siteUrl}/trabalhe-conosco)`);
   lines.push(`- [Contato](${siteUrl}/contato)`);

@@ -833,3 +833,51 @@ export function getPropertySummary(property: Property) {
 
   return parts.join(" ");
 }
+
+// Texto corrido mais longo que o resumo de uma frase (getPropertySummary),
+// montado a partir dos mesmos campos estruturados e dos "highlights" já
+// cadastrados — nenhuma informação nova é inventada aqui, só reorganizada em
+// parágrafos de leitura mais natural, o que ajuda tanto quem lê quanto a
+// citação por buscadores e IAs (ao contrário de uma lista seca de marcadores).
+export function getPropertyNarrative(property: Property) {
+  const place = property.address ?? property.location;
+  const purposeVerb = property.purpose === "Aluguel" ? "para locação" : "à venda";
+
+  const facts: string[] = [];
+  if (property.areaM2) facts.push(`${property.areaM2} m²`);
+  if (property.bedrooms) {
+    facts.push(`${property.bedrooms} ${property.bedrooms === 1 ? "quarto" : "quartos"}`);
+  }
+  if (property.bathrooms) {
+    facts.push(`${property.bathrooms} ${property.bathrooms === 1 ? "banheiro" : "banheiros"}`);
+  }
+  if (property.parkingSpaces) {
+    facts.push(`${property.parkingSpaces} ${property.parkingSpaces === 1 ? "vaga de garagem" : "vagas de garagem"}`);
+  }
+  if (property.furnished) facts.push("mobiliado");
+
+  const opening = [
+    `${property.type} ${purposeVerb} em ${place}${
+      property.neighborhood ? `, no bairro ${property.neighborhood}` : ""
+    }, em ${property.city ?? "Recife"}${property.state ? `/${property.state}` : ""}.`,
+    facts.length > 0 ? `O imóvel tem ${facts.join(", ")}.` : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+
+  const paragraphs = [opening];
+
+  if (property.highlights.length > 0) {
+    paragraphs.push(`${property.highlights.join(". ")}.`);
+  }
+
+  const priceParts = [
+    `Valor${property.purpose === "Aluguel" ? " de locação" : ""}: ${
+      property.priceLabel ? `${property.priceLabel} ` : ""
+    }${formatPrice(property.price, property.purpose)}.`,
+  ];
+  if (property.priceNote) priceParts.push(`${property.priceNote}.`);
+  paragraphs.push(priceParts.join(" "));
+
+  return paragraphs;
+}

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { navLinks, site, whatsappLink } from "@/lib/site";
 import { FacebookIcon, InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
+import { GoogleRatingBadge } from "@/components/google-rating-badge";
 
 export function SiteFooter() {
   return (
@@ -26,6 +27,7 @@ export function SiteFooter() {
             Compra, venda e aluguel de imóveis em Recife e região, com a máxima
             transparência e atenção de corretor especializado.
           </p>
+          <GoogleRatingBadge className="mt-4 text-sm text-cream/70 hover:text-gold-400" />
         </div>
 
         <div>

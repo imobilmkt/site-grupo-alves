@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PropertyGallery } from "@/components/property-gallery";
 import { PropertyCard } from "@/components/property-card";
-import { formatPrice, getPropertyById, getPropertySummary, properties } from "@/data/properties";
+import { formatPrice, getPropertyById, getPropertyNarrative, getPropertySummary, properties } from "@/data/properties";
 import { instagramLink, siteUrl, whatsappLink } from "@/lib/site";
 import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
@@ -61,6 +61,7 @@ export default async function PropertyPage({ params }: PageProps) {
 
   const waMessage = `Olá! Tenho interesse no imóvel "${property.title}" (Ref. ${property.reference}), que vi no site da Grupo Alves Imóveis.`;
   const summary = getPropertySummary(property);
+  const narrative = getPropertyNarrative(property);
 
   const amenityFeatures = [
     ...(property.furnished !== undefined
@@ -165,8 +166,15 @@ export default async function PropertyPage({ params }: PageProps) {
 
             <div className="mt-8">
               <h2 className="font-serif-display text-xl text-navy-900">Sobre o imóvel</h2>
-              <p className="mt-3 text-navy-800/80">{summary}</p>
-              <ul className="mt-4 space-y-2">
+              <div className="mt-3 space-y-3 text-navy-800/80">
+                {narrative.map((paragraph, index) => (
+                  <p key={index}>{paragraph}</p>
+                ))}
+              </div>
+              <h3 className="mt-6 text-sm font-semibold uppercase tracking-wide text-gold-600">
+                Destaques
+              </h3>
+              <ul className="mt-3 space-y-2">
                 {property.highlights.map((item) => (
                   <li key={item} className="flex gap-3 text-navy-800/80">
                     <span className="mt-1 text-gold-500">•</span>

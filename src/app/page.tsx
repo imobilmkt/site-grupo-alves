@@ -6,6 +6,7 @@ import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { PropertySearchBar } from "@/components/property-search-bar";
 import { NeighborhoodExplorer } from "@/components/neighborhood-explorer";
+import { GoogleRatingBadge } from "@/components/google-rating-badge";
 
 const HOME_WHATSAPP_MESSAGE =
   "Olá! Vim pelo site da Grupo Alves Imóveis e gostaria de falar com um corretor.";
@@ -58,6 +59,8 @@ export default function Home() {
                 Ver imóveis
               </Link>
             </div>
+
+            <GoogleRatingBadge className="mt-6 text-sm text-cream/80 hover:text-cream" />
           </div>
         </div>
 

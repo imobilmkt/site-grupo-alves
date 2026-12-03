@@ -128,6 +128,14 @@ export default function FinanciePage() {
               de nossos corretores para simular as condições atuais no seu caso e no imóvel
               escolhido.
             </p>
+            <p>
+              Depois que o financiamento (ou a compra à vista) é aprovado, ainda faltam algumas
+              etapas burocráticas — veja nosso{" "}
+              <Link href="/guia-de-compra" className="font-semibold text-gold-600 hover:underline">
+                guia de ITBI, escritura e registro de imóveis
+              </Link>
+              .
+            </p>
           </div>
         </div>
       </section>
