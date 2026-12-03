@@ -5,8 +5,9 @@ import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 export const metadata: Metadata = {
-  title: "Contato | Grupo Alves Imóveis",
+  title: "Contato",
   description: "Fale com a Grupo Alves Imóveis por telefone, WhatsApp ou mensagem.",
+  alternates: { canonical: "/contato" },
 };
 
 const mapSrc =

@@ -26,6 +26,7 @@ export default function Home() {
           alt="Vista aérea da orla de Boa Viagem, em Recife"
           fill
           priority
+          fetchPriority="high"
           className="object-cover"
           style={{ objectPosition: "50% 64%" }}
         />
@@ -219,7 +220,7 @@ export default function Home() {
               href="/sobre"
               className="mt-7 inline-block text-sm font-semibold text-navy-900 underline-offset-4 hover:text-gold-600 hover:underline"
             >
-              Conheça nossa história
+              Conheça como trabalhamos
             </Link>
           </div>
         </div>

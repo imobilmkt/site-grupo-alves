@@ -6,8 +6,9 @@ import { WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 export const metadata: Metadata = {
-  title: "Financie | Grupo Alves Imóveis",
+  title: "Financie",
   description: "Simule e organize o financiamento do seu imóvel com a Grupo Alves Imóveis.",
+  alternates: { canonical: "/financie" },
 };
 
 export default function FinanciePage() {
@@ -80,6 +81,54 @@ export default function FinanciePage() {
               Ver todos os imóveis disponíveis para financiamento
             </Link>
           </p>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-20">
+        <div className="mx-auto max-w-3xl px-6">
+          <h2 className="font-serif-display text-2xl text-navy-900 md:text-3xl">
+            Como funciona o financiamento imobiliário
+          </h2>
+          <div className="mt-8 space-y-6 text-navy-800/85">
+            <div>
+              <h3 className="font-serif-display text-lg text-navy-900">
+                Entrada e parcelas pelo SAC ou pela Tabela Price
+              </h3>
+              <p className="mt-2">
+                No SAC (Sistema de Amortização Constante), as parcelas começam mais altas e
+                diminuem com o tempo, resultando em menos juros pagos no total. Na Tabela Price,
+                as parcelas são fixas do início ao fim do contrato. A escolha entre os dois
+                sistemas afeta diretamente o valor da parcela inicial e o custo total do
+                financiamento — vale simular os dois antes de decidir.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-serif-display text-lg text-navy-900">Uso do FGTS</h3>
+              <p className="mt-2">
+                Quem tem saldo no FGTS pode usá-lo para compor a entrada, amortizar parcelas ou
+                abater o saldo devedor, desde que o imóvel se enquadre nas regras do programa
+                (residencial, no município onde o comprador trabalha ou reside, entre outras
+                condições). O uso do FGTS pode reduzir bastante o valor financiado.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-serif-display text-lg text-navy-900">
+                Documentação geralmente exigida pelos bancos
+              </h3>
+              <p className="mt-2">
+                RG e CPF, comprovante de renda (contracheque, extrato bancário ou declaração de
+                Imposto de Renda), comprovante de residência e certidões negativas. Para quem
+                também usará o FGTS, é preciso apresentar o extrato do fundo. Cada banco pode
+                pedir documentos adicionais na análise de crédito.
+              </p>
+            </div>
+            <p>
+              Essas condições variam entre a Caixa Econômica Federal e os bancos privados, e
+              mudam com frequência conforme a política de crédito de cada instituição. Fale com um
+              de nossos corretores para simular as condições atuais no seu caso e no imóvel
+              escolhido.
+            </p>
+          </div>
         </div>
       </section>
     </>

@@ -74,6 +74,14 @@ export function ContactForm() {
           className="w-full rounded-lg border border-black/10 px-3 py-2.5 text-sm text-navy-900 outline-none focus:border-gold-500"
         />
       </div>
+      <p className="text-xs text-navy-700/60">
+        Ao enviar, você abre o WhatsApp com esta mensagem pronta para envio a um de nossos
+        corretores. Veja como tratamos seus dados na{" "}
+        <a href="/politica-de-privacidade" className="underline-offset-2 hover:underline">
+          Política de Privacidade
+        </a>
+        .
+      </p>
       <button
         type="submit"
         className="rounded-lg bg-navy-900 px-6 py-3 text-sm font-semibold text-gold-400 transition hover:bg-navy-800"

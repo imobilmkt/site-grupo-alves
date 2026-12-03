@@ -90,9 +90,13 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-white/10 py-5">
-        <p className="mx-auto max-w-7xl px-6 text-center text-xs text-cream/50">
-          © 2026 Grupo Alves Imóveis | {site.creci} — Todos os direitos
-          reservados.
+        <p className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-2 gap-y-1 px-6 text-center text-xs text-cream/50">
+          <span>
+            © 2026 Grupo Alves Imóveis | {site.creci} — Todos os direitos reservados.
+          </span>
+          <Link href="/politica-de-privacidade" className="underline-offset-2 hover:text-gold-400 hover:underline">
+            Política de Privacidade
+          </Link>
         </p>
       </div>
     </footer>

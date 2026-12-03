@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { PropertyGallery } from "@/components/property-gallery";
 import { PropertyCard } from "@/components/property-card";
 import { formatPrice, getPropertyById, getPropertySummary, properties } from "@/data/properties";
-import { instagramLink, site, siteUrl, whatsappLink } from "@/lib/site";
+import { instagramLink, siteUrl, whatsappLink } from "@/lib/site";
 import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
@@ -62,6 +62,15 @@ export default async function PropertyPage({ params }: PageProps) {
   const waMessage = `Olá! Tenho interesse no imóvel "${property.title}" (Ref. ${property.reference}), que vi no site da Grupo Alves Imóveis.`;
   const summary = getPropertySummary(property);
 
+  const amenityFeatures = [
+    ...(property.furnished !== undefined
+      ? [{ "@type": "LocationFeatureSpecification", name: "Mobiliado", value: property.furnished }]
+      : []),
+    ...(property.parkingSpaces
+      ? [{ "@type": "LocationFeatureSpecification", name: "Vaga de garagem", value: true }]
+      : []),
+  ];
+
   const propertyJsonLd = {
     "@context": "https://schema.org",
     "@type": "RealEstateListing",
@@ -70,22 +79,32 @@ export default async function PropertyPage({ params }: PageProps) {
     url: `${siteUrl}/imoveis/${property.id}`,
     image: images.map((src) => `${siteUrl}${src}`),
     sku: property.reference,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: property.address ?? property.location,
-      addressLocality: property.city ?? "Recife",
-      addressRegion: property.state ?? "PE",
-      ...(property.postalCode ? { postalCode: property.postalCode } : {}),
-      addressCountry: "BR",
-    },
+    // Data em que o anúncio foi cadastrado/alterado pela última vez — o
+    // único campo que o schema.org define especificamente para
+    // RealEstateListing como sinal de atualização.
+    datePosted: property.updatedAt,
     about: {
       "@type": property.type === "Casa" ? "SingleFamilyResidence" : "Apartment",
+      name: property.title,
+      // schema.org declara "address" em Place (via Residence/Accommodation),
+      // não em RealEstateListing (que é um WebPage) — por isso o endereço
+      // fica aqui, dentro do imóvel em si, e não no nó da listagem.
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: property.address ?? property.location,
+        addressLocality: property.city ?? "Recife",
+        addressRegion: property.state ?? "PE",
+        ...(property.postalCode ? { postalCode: property.postalCode } : {}),
+        addressCountry: "BR",
+      },
       ...(property.areaM2
         ? { floorSize: { "@type": "QuantitativeValue", value: property.areaM2, unitCode: "MTK" } }
         : {}),
-      ...(property.bedrooms ? { numberOfRooms: property.bedrooms } : {}),
+      ...(property.bedrooms
+        ? { numberOfRooms: property.bedrooms, numberOfBedrooms: property.bedrooms }
+        : {}),
       ...(property.bathrooms ? { numberOfBathroomsTotal: property.bathrooms } : {}),
-      ...(property.furnished !== undefined ? { amenityFeature: property.furnished ? "Mobiliado" : "Sem mobília" } : {}),
+      ...(amenityFeatures.length > 0 ? { amenityFeature: amenityFeatures } : {}),
     },
     offers: {
       "@type": "Offer",
@@ -95,11 +114,10 @@ export default async function PropertyPage({ params }: PageProps) {
         property.purpose === "Aluguel" ? "http://purl.org/goodrelations/v1#LeaseOut" : "http://purl.org/goodrelations/v1#Sell",
       availability: "https://schema.org/InStock",
       url: `${siteUrl}/imoveis/${property.id}`,
-      seller: {
-        "@type": "RealEstateAgent",
-        name: site.name,
-        telephone: `+${site.phoneWhatsapp}`,
-      },
+      // Referencia a mesma entidade declarada no RealEstateAgent sitewide
+      // (layout.tsx), em vez de duplicar uma cópia parcial — unifica o
+      // grafo de entidades para quem lê o schema (buscadores e IAs).
+      seller: { "@id": `${siteUrl}/#organization` },
     },
   };
 

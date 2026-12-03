@@ -5,6 +5,12 @@ import { properties } from "@/data/properties";
 import { site, siteUrl, whatsappLink } from "@/lib/site";
 import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
+import { FaqSection } from "@/components/faq-section";
+import { buildPropertyFaqs } from "@/lib/faq";
+
+const forSale = properties.filter((p) => p.purpose === "Venda");
+const forRent = properties.filter((p) => p.purpose === "Aluguel");
+const allFaqs = [...buildPropertyFaqs(forSale, "Venda"), ...buildPropertyFaqs(forRent, "Aluguel")];
 
 export const metadata: Metadata = {
   title: "Todos os Imóveis",
@@ -88,6 +94,8 @@ export default function TodosOsImoveisPage({ searchParams }: { searchParams: Sea
           <FilteredProperties searchParams={searchParams} />
         </Suspense>
       </section>
+
+      <FaqSection title="Perguntas frequentes" faqs={allFaqs} />
 
       <section className="bg-navy-950 py-16 text-center text-cream">
         <div className="mx-auto max-w-2xl px-6">

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Property } from "@/data/properties";
+import { slugify } from "@/lib/slug";
 
 function buildNeighborhoods(properties: Property[]) {
   const map = new Map<string, { count: number; image: string }>();
@@ -31,7 +32,7 @@ function NeighborhoodTile({
 }) {
   return (
     <Link
-      href={`/todos-os-imoveis?regiao=${encodeURIComponent(name)}`}
+      href={`/imoveis/bairro/${slugify(name)}`}
       className={`group relative block overflow-hidden rounded-2xl ${className}`}
     >
       <Image

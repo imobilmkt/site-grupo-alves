@@ -6,9 +6,10 @@ import { InstagramIcon, WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 export const metadata: Metadata = {
-  title: "Sobre nós | Grupo Alves Imóveis",
+  title: "Sobre nós",
   description:
     "Conheça a Grupo Alves Imóveis: ética, transparência e atendimento personalizado em cada negociação.",
+  alternates: { canonical: "/sobre" },
 };
 
 export default function SobrePage() {
@@ -41,8 +42,11 @@ export default function SobrePage() {
         <div>
           <h2 className="font-serif-display text-2xl text-navy-900 md:text-3xl">Quem somos</h2>
           <p className="mt-4 text-navy-800/85">
-            Precisando de uma solução ou querendo investir no mercado imobiliário, conte com a
-            máxima transparência e atenção de corretor especializado.
+            A Grupo Alves Imóveis atua na compra, venda e aluguel de imóveis em Recife e região,
+            de studios e apartamentos para locação em Boa Viagem a casas de alto padrão em
+            condomínios como Alphaville Francisco Brennand. Seja para morar ou para investir,
+            você conta com corretores dedicados a entender o que você precisa antes de indicar um
+            imóvel.
           </p>
         </div>
       </section>
@@ -61,9 +65,10 @@ export default function SobrePage() {
             Como trabalhamos
           </h2>
           <p className="mt-4 text-navy-800/85">
-            Somos especializados na compra, venda e aluguel de imóveis, prestamos toda a
-            assessoria necessária à realização de uma transação segura e tranquila, com
-            acompanhamento jurídico e operacional de qualidade.
+            Acompanhamos cada etapa do negócio: apresentação do imóvel com ficha completa e fotos
+            reais, negociação de valores e condições, organização da documentação necessária e
+            suporte jurídico e operacional até a assinatura do contrato — seja uma compra, venda
+            ou locação.
           </p>
         </div>
       </section>
@@ -75,9 +80,10 @@ export default function SobrePage() {
               Imóveis que já passaram por nós
             </h2>
             <p className="mt-4 text-navy-800/85">
-              Reconhecidos pela ética profissional e transparência no mercado imobiliário,
-              oferecemos a nossos clientes um atendimento personalizado, resultando em segurança
-              e satisfação em todos os negócios realizados.
+              Nosso portfólio reúne desde studios e apartamentos para locação em Boa Viagem até
+              casas de alto padrão em condomínios como Alphaville Francisco Brennand e Vargem
+              Fria, em Jaboatão dos Guararapes — um retrato de como atuamos em diferentes perfis
+              de imóvel e de cliente.
             </p>
           </div>
 

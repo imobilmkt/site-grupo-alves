@@ -23,6 +23,11 @@ export type Property = {
   images?: string[];
   reference: string;
   instagramUrl?: string;
+  // Data da última alteração real do anúncio (derivada do histórico do git
+  // no momento do cadastro), usada no sitemap em vez de "agora" fixo — o que
+  // tornaria a data de modificação inútil como sinal de atualização para
+  // buscadores e IAs.
+  updatedAt: string;
 };
 
 // Imóveis cadastrados para as campanhas de Google Ads, a partir das fotos
@@ -56,6 +61,7 @@ export const properties: Property[] = [
     image: "/properties/icon-design-living/01.jpg",
     images: Array.from({ length: 13 }, (_, i) => `/properties/icon-design-living/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA008",
+    updatedAt: "2026-10-28",
   },
   {
     id: "studio-portal-dos-corais",
@@ -87,6 +93,7 @@ export const properties: Property[] = [
     image: "/properties/studio-portal-dos-corais/01.jpg",
     images: Array.from({ length: 20 }, (_, i) => `/properties/studio-portal-dos-corais/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA009",
+    updatedAt: "2026-10-28",
   },
   {
     id: "edf-maria-ligia",
@@ -118,6 +125,7 @@ export const properties: Property[] = [
     image: "/properties/edf-maria-ligia/01.jpg",
     images: Array.from({ length: 17 }, (_, i) => `/properties/edf-maria-ligia/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA010",
+    updatedAt: "2026-10-28",
   },
   {
     id: "quinta-manuel-rodrigues",
@@ -144,6 +152,7 @@ export const properties: Property[] = [
     image: "/properties/quinta-manuel-rodrigues/01.jpg",
     images: Array.from({ length: 16 }, (_, i) => `/properties/quinta-manuel-rodrigues/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA011",
+    updatedAt: "2026-10-28",
   },
   {
     id: "alphaville-francisco-brennand",
@@ -174,6 +183,7 @@ export const properties: Property[] = [
     image: "/properties/alphaville-francisco-brennand/01.jpg",
     images: Array.from({ length: 16 }, (_, i) => `/properties/alphaville-francisco-brennand/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA012",
+    updatedAt: "2026-10-28",
   },
   {
     id: "alphaville-pernambuco-2",
@@ -205,6 +215,7 @@ export const properties: Property[] = [
     image: "/properties/alphaville-pernambuco-2/01.jpg",
     images: Array.from({ length: 16 }, (_, i) => `/properties/alphaville-pernambuco-2/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA013",
+    updatedAt: "2026-10-19",
   },
   {
     id: "jardim-tulipas-30-andar",
@@ -236,6 +247,7 @@ export const properties: Property[] = [
     image: "/properties/jardim-tulipas-30-andar/01.jpg",
     images: Array.from({ length: 16 }, (_, i) => `/properties/jardim-tulipas-30-andar/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA014",
+    updatedAt: "2026-10-28",
   },
   {
     id: "jardim-tulipas-18-andar",
@@ -269,6 +281,7 @@ export const properties: Property[] = [
     image: "/properties/jardim-tulipas-18-andar/01.jpg",
     images: Array.from({ length: 8 }, (_, i) => `/properties/jardim-tulipas-18-andar/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA015",
+    updatedAt: "2026-10-28",
   },
   {
     id: "costa-blanca",
@@ -298,6 +311,7 @@ export const properties: Property[] = [
     image: "/properties/costa-blanca/01.jpg",
     images: Array.from({ length: 18 }, (_, i) => `/properties/costa-blanca/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA016",
+    updatedAt: "2026-11-25",
   },
   {
     id: "parador-de-cervantes",
@@ -325,6 +339,7 @@ export const properties: Property[] = [
     image: "/properties/parador-de-cervantes/01.jpg",
     images: Array.from({ length: 21 }, (_, i) => `/properties/parador-de-cervantes/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA017",
+    updatedAt: "2026-11-25",
   },
   {
     id: "plaza-athenee",
@@ -355,6 +370,7 @@ export const properties: Property[] = [
     image: "/properties/plaza-athenee/01.jpg",
     images: Array.from({ length: 21 }, (_, i) => `/properties/plaza-athenee/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA018",
+    updatedAt: "2026-11-25",
   },
   {
     id: "paiva-home-stay",
@@ -380,6 +396,7 @@ export const properties: Property[] = [
     image: "/properties/paiva-home-stay/01.jpg",
     images: Array.from({ length: 11 }, (_, i) => `/properties/paiva-home-stay/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA019",
+    updatedAt: "2026-11-25",
   },
   {
     id: "edf-maria-renda",
@@ -409,6 +426,7 @@ export const properties: Property[] = [
     image: "/properties/edf-maria-renda/01.jpg",
     images: Array.from({ length: 16 }, (_, i) => `/properties/edf-maria-renda/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA020",
+    updatedAt: "2026-11-26",
   },
   {
     id: "portal-da-praia",
@@ -435,6 +453,7 @@ export const properties: Property[] = [
     image: "/properties/portal-da-praia/01.jpg",
     images: Array.from({ length: 12 }, (_, i) => `/properties/portal-da-praia/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA021",
+    updatedAt: "2026-12-01",
   },
   {
     id: "maria-katarina",
@@ -466,6 +485,7 @@ export const properties: Property[] = [
     image: "/properties/maria-katarina/01.jpg",
     images: Array.from({ length: 26 }, (_, i) => `/properties/maria-katarina/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA022",
+    updatedAt: "2026-12-01",
   },
   {
     id: "recife-flat",
@@ -492,6 +512,7 @@ export const properties: Property[] = [
     image: "/properties/recife-flat/01.jpg",
     images: Array.from({ length: 20 }, (_, i) => `/properties/recife-flat/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA023",
+    updatedAt: "2026-12-01",
   },
   {
     id: "bosque-da-tamarineira",
@@ -522,6 +543,7 @@ export const properties: Property[] = [
     image: "/properties/bosque-da-tamarineira/01.jpg",
     images: Array.from({ length: 18 }, (_, i) => `/properties/bosque-da-tamarineira/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA024",
+    updatedAt: "2026-12-01",
   },
   {
     id: "candeias-ville",
@@ -546,6 +568,7 @@ export const properties: Property[] = [
     image: "/properties/candeias-ville/01.jpg",
     images: Array.from({ length: 12 }, (_, i) => `/properties/candeias-ville/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA025",
+    updatedAt: "2026-12-01",
   },
 ];
 

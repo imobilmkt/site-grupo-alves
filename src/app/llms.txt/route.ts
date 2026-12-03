@@ -1,6 +1,7 @@
 import { formatPrice, properties } from "@/data/properties";
 import { site, siteUrl } from "@/lib/site";
 import { buildPropertyFaqs } from "@/lib/faq";
+import { slugify } from "@/lib/slug";
 
 // Arquivo seguindo a convenção llms.txt (https://llmstxt.org): um resumo em
 // Markdown, pensado para ser lido por assistentes de IA, com os dados centrais
@@ -60,6 +61,14 @@ function buildLlmsTxt() {
     lines.push("");
   }
 
+  lines.push("## Imóveis por bairro");
+  lines.push("");
+  const neighborhoods = Array.from(new Set(properties.map((p) => p.neighborhood).filter(Boolean))) as string[];
+  for (const name of neighborhoods) {
+    lines.push(`- [Imóveis em ${name}](${siteUrl}/imoveis/bairro/${slugify(name)})`);
+  }
+
+  lines.push("");
   lines.push("## Outras páginas");
   lines.push("");
   lines.push(`- [Todos os imóveis (busca por região, metragem, venda ou aluguel)](${siteUrl}/todos-os-imoveis)`);
@@ -70,6 +79,8 @@ function buildLlmsTxt() {
   lines.push(`- [Negociar/anunciar um imóvel](${siteUrl}/negocie)`);
   lines.push(`- [Trabalhe conosco](${siteUrl}/trabalhe-conosco)`);
   lines.push(`- [Contato](${siteUrl}/contato)`);
+  lines.push(`- [Política de Privacidade](${siteUrl}/politica-de-privacidade)`);
+  lines.push(`- [Versão completa, com descrição e fotos de cada imóvel](${siteUrl}/llms-full.txt)`);
 
   return lines.join("\n");
 }

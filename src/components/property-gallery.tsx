@@ -33,7 +33,13 @@ export function PropertyGallery({ images, title }: { images: string[]; title: st
               }`}
               aria-label={`Ver foto ${index + 1}`}
             >
-              <Image src={src} alt="" fill sizes="120px" className="object-cover" />
+              <Image
+                src={src}
+                alt={`${title} - miniatura foto ${index + 1}`}
+                fill
+                sizes="120px"
+                className="object-cover"
+              />
             </button>
           ))}
         </div>

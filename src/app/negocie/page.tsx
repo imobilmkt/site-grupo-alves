@@ -6,8 +6,9 @@ import { WhatsAppIcon } from "@/components/icons";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 export const metadata: Metadata = {
-  title: "Negocie seu Imóvel | Grupo Alves Imóveis",
+  title: "Negocie seu Imóvel",
   description: "Cadastre seu imóvel para venda ou aluguel com a Grupo Alves Imóveis.",
+  alternates: { canonical: "/negocie" },
 };
 
 export default function NegociePage() {
@@ -80,6 +81,54 @@ export default function NegociePage() {
               Ver todos os imóveis negociados pela Grupo Alves
             </Link>
           </p>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-20">
+        <div className="mx-auto max-w-3xl px-6">
+          <h2 className="font-serif-display text-2xl text-navy-900 md:text-3xl">
+            Como funciona a intermediação do seu imóvel
+          </h2>
+          <ol className="mt-8 space-y-6 text-navy-800/85">
+            <li>
+              <h3 className="font-serif-display text-lg text-navy-900">
+                1. Avaliação e definição do valor
+              </h3>
+              <p className="mt-2">
+                Avaliamos o imóvel considerando localização, metragem, estado de conservação e
+                comparáveis na região, para chegar a um valor de venda ou aluguel compatível com o
+                mercado atual em Recife e região.
+              </p>
+            </li>
+            <li>
+              <h3 className="font-serif-display text-lg text-navy-900">
+                2. Organização da documentação
+              </h3>
+              <p className="mt-2">
+                Ajudamos a reunir a documentação necessária do imóvel e do proprietário
+                (matrícula atualizada, certidões negativas, IPTU, entre outros), evitando
+                atrasos quando surge um interessado.
+              </p>
+            </li>
+            <li>
+              <h3 className="font-serif-display text-lg text-navy-900">3. Divulgação</h3>
+              <p className="mt-2">
+                Fotografamos o imóvel, montamos a ficha completa e divulgamos no site e nos canais
+                da Grupo Alves Imóveis, incluindo Instagram e WhatsApp, para o público certo de
+                compradores ou locatários.
+              </p>
+            </li>
+            <li>
+              <h3 className="font-serif-display text-lg text-navy-900">
+                4. Negociação e fechamento
+              </h3>
+              <p className="mt-2">
+                Conduzimos a negociação de valor e condições com o interessado e acompanhamos a
+                formalização do contrato de compra e venda ou locação, com suporte jurídico até a
+                assinatura.
+              </p>
+            </li>
+          </ol>
         </div>
       </section>
     </>
