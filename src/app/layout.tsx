@@ -68,7 +68,7 @@ const areaServed = [
   { "@type": "City", name: "Jaboatão dos Guararapes" },
   { "@type": "Place", name: "Boa Viagem" },
   { "@type": "Place", name: "Alphaville Francisco Brennand" },
-  { "@type": "Place", name: "Vargem Fria" },
+  { "@type": "Place", name: "Alphaville PE1 e PE2" },
   { "@type": "Place", name: "Barra de Jangada" },
   { "@type": "Place", name: "Tamarineira" },
   { "@type": "Place", name: "Candeias" },

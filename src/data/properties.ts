@@ -187,10 +187,10 @@ export const properties: Property[] = [
   },
   {
     id: "alphaville-pernambuco-2",
-    title: "Casa exclusiva em Vargem Fria, Jaboatão dos Guararapes",
-    location: "Vargem Fria, Jaboatão dos Guararapes - PE",
-    address: "Rodovia BR 232, Km 17.1 - Vargem Fria, Jaboatão dos Guararapes - PE",
-    neighborhood: "Vargem Fria",
+    title: "Casa exclusiva no Alphaville PE1 e PE2, Jaboatão dos Guararapes",
+    location: "Alphaville PE1 e PE2, Jaboatão dos Guararapes - PE",
+    address: "Rodovia BR 232, Km 17.1 - Alphaville PE1 e PE2, Jaboatão dos Guararapes - PE",
+    neighborhood: "Alphaville PE1 e PE2",
     city: "Jaboatão dos Guararapes",
     state: "PE",
     type: "Casa",
@@ -215,7 +215,7 @@ export const properties: Property[] = [
     image: "/properties/alphaville-pernambuco-2/01.jpg",
     images: Array.from({ length: 16 }, (_, i) => `/properties/alphaville-pernambuco-2/${String(i + 1).padStart(2, "0")}.jpg`),
     reference: "GA013",
-    updatedAt: "2026-10-19",
+    updatedAt: "2026-12-04",
   },
   {
     id: "jardim-tulipas-30-andar",

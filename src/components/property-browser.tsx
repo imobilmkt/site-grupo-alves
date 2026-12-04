@@ -140,7 +140,7 @@ export function PropertyBrowser({
       </button>
 
       <div className="lg:grid lg:grid-cols-[280px_1fr] lg:gap-10">
-        <aside className={`${mobileFiltersOpen ? "block" : "hidden"} mb-8 h-fit rounded-2xl bg-cream p-6 lg:sticky lg:top-24 lg:block lg:mb-0`}>
+        <aside className={`${mobileFiltersOpen ? "block" : "hidden"} mb-8 h-fit rounded-2xl bg-cream p-6 lg:sticky lg:top-24 lg:block lg:mb-0 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto`}>
           <div className="flex items-center justify-between">
             <h2 className="font-serif-display text-lg text-navy-900">Filtros</h2>
             <button

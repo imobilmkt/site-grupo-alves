@@ -81,9 +81,9 @@ export default function SobrePage() {
             </h2>
             <p className="mt-4 text-navy-800/85">
               Nosso portfólio reúne desde studios e apartamentos para locação em Boa Viagem até
-              casas de alto padrão em condomínios como Alphaville Francisco Brennand e Vargem
-              Fria, em Jaboatão dos Guararapes — um retrato de como atuamos em diferentes perfis
-              de imóvel e de cliente.
+              casas de alto padrão em condomínios como Alphaville Francisco Brennand e Alphaville
+              PE1 e PE2, em Jaboatão dos Guararapes — um retrato de como atuamos em diferentes
+              perfis de imóvel e de cliente.
             </p>
           </div>
 
