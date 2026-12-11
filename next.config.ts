@@ -34,6 +34,12 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   images: {
+    // A cota de otimização de imagens da Vercel é compartilhada entre todos
+    // os sites do time e já foi excedida, fazendo o next/image devolver 402
+    // (OPTIMIZED_IMAGE_REQUEST_PAYMENT_REQUIRED) em produção — as fotos dos
+    // imóveis existem e são leves (poucas centenas de KB), então servimos
+    // os arquivos originais direto, sem depender dessa cota.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
