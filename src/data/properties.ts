@@ -597,8 +597,11 @@ export const properties: Property[] = [
       "4º andar, em prédio com 19 andares e 4 apartamentos por andar",
       "Condomínio com portaria eletrônica, mini mercado, piscina, playground e minicampo",
     ],
-    image: "/properties/montreal/01.jpg",
-    images: Array.from({ length: 18 }, (_, i) => `/properties/montreal/${String(i + 1).padStart(2, "0")}.jpg`),
+    image: "/properties/montreal/19.jpg",
+    images: [
+      "/properties/montreal/19.jpg",
+      ...Array.from({ length: 18 }, (_, i) => `/properties/montreal/${String(i + 1).padStart(2, "0")}.jpg`),
+    ],
     reference: "GA026",
     updatedAt: "2026-12-03",
   },
