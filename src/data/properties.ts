@@ -498,7 +498,7 @@ export const properties: Property[] = [
     postalCode: "51030-320",
     type: "Apartamento",
     purpose: "Aluguel",
-    price: 4500,
+    price: 4000,
     areaM2: 52,
     bedrooms: 1,
     parkingSpaces: 1,
